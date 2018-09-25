@@ -1,6 +1,8 @@
 ### 「楼+ 机器学习实战」课程内容修订日志
 
-***### 2018.09.25
+***
+
+### 2018.09.25
 
 1. `修复` `week2-朴素贝叶斯` scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85855)
 2. `修复` `week2-高斯分布函数实现及绘图` 高斯分布公式方差应描述为标准差。[问题链接](https://www.shiyanlou.com/questions/85906)
