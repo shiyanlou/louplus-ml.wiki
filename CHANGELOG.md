@@ -8,6 +8,7 @@
 2. `修复` `week2-高斯分布函数实现及绘图` 高斯分布公式方差应描述为标准差。[问题链接](https://www.shiyanlou.com/questions/85906)
 3. `修复` `week2-支持向量机` 噪声点个数应为 11 个。[问题链接](https://www.shiyanlou.com/questions/85923)
 4. `修复` `week2-K 近邻算法` `lambda` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85952)
+5. `新增` `week2-线性回归` 矩阵求导课外阅读链接。[问题链接](https://www.shiyanlou.com/questions/85956)
 
 ### 2018.09.21
 
