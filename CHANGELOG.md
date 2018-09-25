@@ -1,6 +1,12 @@
 ### 「楼+ 机器学习实战」课程内容修订日志
 
-***
+***### 2018.09.25
+
+1. `修复` `week2-朴素贝叶斯` scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85855)
+2. `修复` `week2-高斯分布函数实现及绘图` 高斯分布公式方差应描述为标准差。[问题链接](https://www.shiyanlou.com/questions/85906)
+3. `修复` `week2-支持向量机` 噪声点个数应为 11 个。[问题链接](https://www.shiyanlou.com/questions/85923)
+4. `修复` `week2-K 近邻算法` `lambda` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85952)
+
 ### 2018.09.21
 
 1. `修复` `week2-逻辑回归` 代码样式及注释错误。
