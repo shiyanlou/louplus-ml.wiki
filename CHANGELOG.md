@@ -4,35 +4,33 @@
 
 ### 2018.09.25
 
-1. `修复` `week2-朴素贝叶斯` scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85855)
-2. `修复` `week2-高斯分布函数实现及绘图` 高斯分布公式方差应描述为标准差。[问题链接](https://www.shiyanlou.com/questions/85906)
-3. `修复` `week2-支持向量机` 噪声点个数应为 11 个。[问题链接](https://www.shiyanlou.com/questions/85923)
-4. `修复` `week2-K 近邻算法` `lambda` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85952)
-5. `新增` `week2-线性回归` 矩阵求导课外阅读链接。[问题链接](https://www.shiyanlou.com/questions/85956)
+* `修复` `week2-朴素贝叶斯` scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85855)
+* `修复` `week2-高斯分布函数实现及绘图` 高斯分布公式方差应描述为标准差。[问题链接](https://www.shiyanlou.com/questions/85906)
+* `修复` `week2-支持向量机` 噪声点个数应为 11 个。[问题链接](https://www.shiyanlou.com/questions/85923)
+* `修复` `week2-K 近邻算法` `lambda` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85952)
+* `新增` `week2-线性回归` 矩阵求导课外阅读链接。[问题链接](https://www.shiyanlou.com/questions/85956)
 
 ### 2018.09.21
 
-1. `修复` `week2-逻辑回归` 代码样式及注释错误。
+* `修复` `week2-逻辑回归` 代码样式及注释错误。
 
 ### 2018.09.20
 
-1. `新增` `week6-使用 GAN 生成动漫人物头像` PyTorch 预置数据集模块介绍。[EN 未更新]
-
-2. `新增` `week6-RNN 循环神经网络` 余弦相似度的衡量方法等内容。[EN 未更新]
-
+* `新增` `week6-使用 GAN 生成动漫人物头像` PyTorch 预置数据集模块介绍。[EN 未更新]
+* `新增` `week6-RNN 循环神经网络` 余弦相似度的衡量方法等内容。[EN 未更新]
 
 ### 2018.09.15
 
-1. `修复`  `week1-岭回归和 LASSO 回归` 希尔伯特矩应求解行列式为 `0`。[问题链接](https://www.shiyanlou.com/questions/85503)
+* `修复`  `week1-岭回归和 LASSO 回归` 希尔伯特矩应求解行列式为 `0`。[问题链接](https://www.shiyanlou.com/questions/85503)
 
 ### 2018.09.14
 
-1. `修复`  `week1-线性回归` 平方损失函数公式描述不准确。
-2. `修复`  `week1-北京市住房价格预测` MAPE 描述歧义。
+* `修复`  `week1-线性回归` 平方损失函数公式描述不准确。
+* `修复`  `week1-北京市住房价格预测` MAPE 描述歧义。
 
 ### 2018.09.12
 
-1. `修复`  `week1-多项式回归` 修复次数说明错误。
+* `修复`  `week1-多项式回归` 修复次数说明错误。
 
 ### 2018.09.07
 
@@ -41,14 +39,14 @@
 
 ### 2018.09.03
 
-1. `修复` `week2-决策树` 分类点错误，并替换配图。
-2. `修复` `week6-RNN 循环神经网络` LSTM 公式错误。
-3. `修复` `week6-使用 GAN 生成动漫人物头像` 修复 GAN 判别器模型配图错误。
+* `修复` `week2-决策树` 分类点错误，并替换配图。
+* `修复` `week6-RNN 循环神经网络` LSTM 公式错误。
+* `修复` `week6-使用 GAN 生成动漫人物头像` 修复 GAN 判别器模型配图错误。
 
 ### 2018.08.29
 
-1. `新增` `week7-深度学习环境搭建指南` 免费 Notebook 使用介绍内容。
+* `新增` `week7-深度学习环境搭建指南` 免费 Notebook 使用介绍内容。
 
 ### 2018.08.28
 
-1. `修复` `week2-决策树` 实验 1 处内容错误。
+* `修复` `week2-决策树` 实验 1 处内容错误。
