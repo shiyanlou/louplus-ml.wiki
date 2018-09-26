@@ -3,8 +3,9 @@
 ***
 ### 2018.09.26
 
-* `修复` 多个实验中 scikit-learn 拼写错误。
-
+* `修复` 多个实验中 scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/86033)
+* `修复` `week2-决策树` 补充未考虑划分点情况内容。[问题链接](https://www.shiyanlou.com/questions/86026)
+* `修复` `week2-决策树` IV 值计算错误。[问题链接](https://www.shiyanlou.com/questions/86022)
 
 ### 2018.09.25
 
