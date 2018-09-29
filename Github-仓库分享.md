@@ -6,14 +6,14 @@
 ```
 
 ### 常用模块
-* [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn)
-* [pandas-dev/pandas](https://github.com/pandas-dev/pandas)
-* [numpy/numpy](https://github.com/numpy/numpy)
-* [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib)
-* [mwaskom/seaborn](https://github.com/mwaskom/seaborn)
-* [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)
-* [pytorch/pytorch](https://github.com/pytorch/pytorch)
-* [keras-team/keras](https://github.com/keras-team/keras)
+* [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn)：机器学习算法库
+* [pandas-dev/pandas](https://github.com/pandas-dev/pandas)：数据分析工具库
+* [numpy/numpy](https://github.com/numpy/numpy)：科学计算工具库
+* [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib)：绘图工具库
+* [mwaskom/seaborn](https://github.com/mwaskom/seaborn)：绘图工具库
+* [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)：Google 开源深度学习框架
+* [pytorch/pytorch](https://github.com/pytorch/pytorch)：Facebook 开源深度学习框架
+* [keras-team/keras](https://github.com/keras-team/keras)：深度学习框架高层 API
 
 
 ### 其他
