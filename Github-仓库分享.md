@@ -1,4 +1,4 @@
-### 常用模块官方仓库
+### 常用模块
 * [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [pandas-dev/pandas](https://github.com/pandas-dev/pandas)
 * [numpy/numpy](https://github.com/numpy/numpy)
