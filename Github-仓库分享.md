@@ -11,4 +11,4 @@
 
 ### 其他
 
-* [imhuay/Algorithm_Interview_Notes-Chinese]：https://github.com/imhuay/Algorithm_Interview_Notes-Chinese)(机器学习面试笔记
+* [imhuay/Algorithm_Interview_Notes-Chinese]https://github.com/imhuay/Algorithm_Interview_Notes-Chinese)：机器学习面试笔记
