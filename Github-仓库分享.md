@@ -5,8 +5,6 @@
 1. 可在链接后以中文冒号开始添加必要的仓库说明文字。
 ```
 
-***
-
 ### 常用模块
 * [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [pandas-dev/pandas](https://github.com/pandas-dev/pandas)
