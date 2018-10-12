@@ -1,6 +1,9 @@
 ```
 「楼+ 机器学习实战」课程内容修订日志
 ```
+### 2018.10.12
+* `修复` `week3-谱聚类等其他聚类方法` 超链接失效。[问题链接](https://www.shiyanlou.com/questions/86932)
+
 ### 2018.10.08
 * `修复` `week3-使用密度聚类追踪共享单车分布` DBSCAN 拼写错误。[问题链接](https://www.shiyanlou.com/questions/86530)
 
