@@ -1,6 +1,9 @@
 ```
 「楼+ 机器学习实战」课程内容修订日志
 ```
+### 2018.10.16
+* `修复` `week4-使用 Sarsa 完成迷宫挑战` 预置代码按照伪代码严格实现。[问题链接](https://www.shiyanlou.com/questions/86967)
+
 ### 2018.10.12
 * `修复` `week3-谱聚类等其他聚类方法` 超链接失效。[问题链接](https://www.shiyanlou.com/questions/86932)
 
