@@ -2,6 +2,10 @@
 「楼+ 机器学习实战」课程内容修订日志
 ```
 ### 2018.10.16
+* `修复` `week5-Keras 介绍及使用` pydot 绘图问题。[问题链接](https://www.shiyanlou.com/questions/87569)
+* `修复` `week5-TensorFlow 介绍及使用` 超链接失效问题。[问题链接](https://www.shiyanlou.com/questions/87573)
+
+### 2018.10.16
 * `修复` `week4-使用 Sarsa 完成迷宫挑战` 预置代码按照伪代码严格实现。[问题链接](https://www.shiyanlou.com/questions/86967)
 
 ### 2018.10.12
@@ -9,7 +13,6 @@
 
 ### 2018.10.08
 * `修复` `week3-使用密度聚类追踪共享单车分布` DBSCAN 拼写错误。[问题链接](https://www.shiyanlou.com/questions/86530)
-
 
 ### 2018.09.29
 * `修复` `week2-逻辑回归` 优化算法实验代码冗余问题。
