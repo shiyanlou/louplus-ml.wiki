@@ -1,6 +1,9 @@
 ```
 「楼+ 机器学习实战」课程内容修订日志
 ```
+### 2018.10.20
+* `优化` `week6` 若干小问题。
+
 ### 2018.10.19
 * `修复` `week5-Keras 介绍及使用` pydot 绘图问题。[问题链接](https://www.shiyanlou.com/questions/87569)
 * `修复` `week5-TensorFlow 介绍及使用` 超链接失效问题。[问题链接](https://www.shiyanlou.com/questions/87573)
