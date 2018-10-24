@@ -1,6 +1,9 @@
 ```
 「楼+ 机器学习实战」课程内容修订日志
 ```
+### 2018.10.24
+* `新增` `week5-PyTorch 介绍及使用` GPU 实验。[问题链接](https://www.shiyanlou.com/questions/87895)
+
 ### 2018.10.20
 * `修复` `week5-使用 Keras 序贯模型预测评论情绪` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/87821)
 
