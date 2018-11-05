@@ -1,8 +1,12 @@
 ```
 「楼+ 机器学习实战」课程内容修订日志
 ```
+### 2018.11.5
+* `修复` 第二周思维导图拼写错误 1 处。[#56](https://github.com/shiyanlou/louplus-ml/issues/56)
+* `修复` GAN 实验中 CUDA 转换赋值错误 1 处。[#55](https://github.com/shiyanlou/louplus-ml/issues/55)
+
 ### 2018.10.29
-* `修复` 知识点描述错误。#35
+* `修复` 知识点描述错误。[#35](https://github.com/shiyanlou/louplus-ml/issues/35)
 
 ### 2018.10.29
 * `优化` 优化课程版权信息重复的问题，以及课程名称样式。
