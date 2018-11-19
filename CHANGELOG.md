@@ -1,6 +1,9 @@
 ```
 「楼+ 机器学习实战」课程内容修订日志
 ```
+### 2018.11.19
+* `修复` 岭回归和 LASSO 回归：相关性系数解释错误。
+
 ### 2018.11.5
 * `修复` 第二周思维导图拼写错误 1 处。[#56](https://github.com/shiyanlou/louplus-ml/issues/56)
 * `修复` GAN 实验中 CUDA 转换赋值错误 1 处。[#55](https://github.com/shiyanlou/louplus-ml/issues/55)
