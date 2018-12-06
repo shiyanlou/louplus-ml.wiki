@@ -1,22 +1,25 @@
 ```
 「楼+ 机器学习实战」课程内容修订日志
 ```
+### 2018.12.06
+* `修订` 谱聚类实验：语句错误。
+
 ### 2018.12.05
 * `新增` 从 ML04 新增机器学习项目挑战。[因特殊原因无法更新至之前班次]
 * `新增` 从 ML05 新增朴素贝叶斯垃圾邮件分类实验。[因特殊原因无法更新至之前班次]
 
 ### 2018.11.28
-* `修复` 实验-线性回归：特征名称列举错误。
+* `修订` 实验-线性回归：特征名称列举错误。
 
 ### 2018.11.19
-* `修复` 岭回归和 LASSO 回归：相关性系数解释错误。
+* `修订` 岭回归和 LASSO 回归：相关性系数解释错误。
 
 ### 2018.11.5
-* `修复` 第二周思维导图拼写错误 1 处。[#56](https://github.com/shiyanlou/louplus-ml/issues/56)
-* `修复` GAN 实验中 CUDA 转换赋值错误 1 处。[#55](https://github.com/shiyanlou/louplus-ml/issues/55)
+* `修订` 第二周思维导图拼写错误 1 处。[#56](https://github.com/shiyanlou/louplus-ml/issues/56)
+* `修订` GAN 实验中 CUDA 转换赋值错误 1 处。[#55](https://github.com/shiyanlou/louplus-ml/issues/55)
 
 ### 2018.10.29
-* `修复` 知识点描述错误。[#35](https://github.com/shiyanlou/louplus-ml/issues/35)
+* `修订` 知识点描述错误。[#35](https://github.com/shiyanlou/louplus-ml/issues/35)
 
 ### 2018.10.29
 * `优化` 优化课程版权信息重复的问题，以及课程名称样式。
@@ -25,26 +28,26 @@
 * `新增` `week5-PyTorch 介绍及使用` GPU 实验。[问题链接](https://www.shiyanlou.com/questions/87895)
 
 ### 2018.10.20
-* `修复` `week5-使用 Keras 序贯模型预测评论情绪` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/87821)
+* `修订` `week5-使用 Keras 序贯模型预测评论情绪` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/87821)
 
 ### 2018.10.20
 * `优化` `week6` 若干小问题。
 
 ### 2018.10.19
-* `修复` `week5-Keras 介绍及使用` pydot 绘图问题。[问题链接](https://www.shiyanlou.com/questions/87569)
-* `修复` `week5-TensorFlow 介绍及使用` 超链接失效问题。[问题链接](https://www.shiyanlou.com/questions/87573)
+* `修订` `week5-Keras 介绍及使用` pydot 绘图问题。[问题链接](https://www.shiyanlou.com/questions/87569)
+* `修订` `week5-TensorFlow 介绍及使用` 超链接失效问题。[问题链接](https://www.shiyanlou.com/questions/87573)
 
 ### 2018.10.16
-* `修复` `week4-使用 Sarsa 完成迷宫挑战` 预置代码按照伪代码严格实现。[问题链接](https://www.shiyanlou.com/questions/86967)
+* `修订` `week4-使用 Sarsa 完成迷宫挑战` 预置代码按照伪代码严格实现。[问题链接](https://www.shiyanlou.com/questions/86967)
 
 ### 2018.10.12
-* `修复` `week3-谱聚类等其他聚类方法` 超链接失效。[问题链接](https://www.shiyanlou.com/questions/86932)
+* `修订` `week3-谱聚类等其他聚类方法` 超链接失效。[问题链接](https://www.shiyanlou.com/questions/86932)
 
 ### 2018.10.08
-* `修复` `week3-使用密度聚类追踪共享单车分布` DBSCAN 拼写错误。[问题链接](https://www.shiyanlou.com/questions/86530)
+* `修订` `week3-使用密度聚类追踪共享单车分布` DBSCAN 拼写错误。[问题链接](https://www.shiyanlou.com/questions/86530)
 
 ### 2018.09.29
-* `修复` `week2-逻辑回归` 优化算法实验代码冗余问题。
+* `修订` `week2-逻辑回归` 优化算法实验代码冗余问题。
 * `优化` `week2-人工神经网络` 权重更新时输出结果显示。
 
 ### 2018.09.27
@@ -57,21 +60,21 @@
 
 ### 2018.09.26
 
-* `修复` 多个实验中 scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/86033)
-* `修复` `week2-决策树` 补充未考虑划分点情况内容。[问题链接](https://www.shiyanlou.com/questions/86026)
-* `修复` `week2-决策树` IV 值计算错误。[问题链接](https://www.shiyanlou.com/questions/86022)
+* `修订` 多个实验中 scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/86033)
+* `修订` `week2-决策树` 补充未考虑划分点情况内容。[问题链接](https://www.shiyanlou.com/questions/86026)
+* `修订` `week2-决策树` IV 值计算错误。[问题链接](https://www.shiyanlou.com/questions/86022)
 
 ### 2018.09.25
 
-* `修复` `week2-朴素贝叶斯` scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85855)
-* `修复` `week2-高斯分布函数实现及绘图` 高斯分布公式方差应描述为标准差。[问题链接](https://www.shiyanlou.com/questions/85906)
-* `修复` `week2-支持向量机` 噪声点个数应为 11 个。[问题链接](https://www.shiyanlou.com/questions/85923)
-* `修复` `week2-K 近邻算法` `lambda` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85952)
+* `修订` `week2-朴素贝叶斯` scikit-learn 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85855)
+* `修订` `week2-高斯分布函数实现及绘图` 高斯分布公式方差应描述为标准差。[问题链接](https://www.shiyanlou.com/questions/85906)
+* `修订` `week2-支持向量机` 噪声点个数应为 11 个。[问题链接](https://www.shiyanlou.com/questions/85923)
+* `修订` `week2-K 近邻算法` `lambda` 拼写错误。[问题链接](https://www.shiyanlou.com/questions/85952)
 * `新增` `week2-线性回归` 矩阵求导课外阅读链接。[问题链接](https://www.shiyanlou.com/questions/85956)
 
 ### 2018.09.21
 
-* `修复` `week2-逻辑回归` 代码样式及注释错误。
+* `修订` `week2-逻辑回归` 代码样式及注释错误。
 
 ### 2018.09.20
 
@@ -80,27 +83,27 @@
 
 ### 2018.09.15
 
-* `修复`  `week1-岭回归和 LASSO 回归` 希尔伯特矩应求解行列式为 `0`。[问题链接](https://www.shiyanlou.com/questions/85503)
+* `修订`  `week1-岭回归和 LASSO 回归` 希尔伯特矩应求解行列式为 `0`。[问题链接](https://www.shiyanlou.com/questions/85503)
 
 ### 2018.09.14
 
-* `修复`  `week1-线性回归` 平方损失函数公式描述不准确。
-* `修复`  `week1-北京市住房价格预测` MAPE 描述歧义。
+* `修订`  `week1-线性回归` 平方损失函数公式描述不准确。
+* `修订`  `week1-北京市住房价格预测` MAPE 描述歧义。
 
 ### 2018.09.12
 
-* `修复`  `week1-多项式回归` 修复次数说明错误。
+* `修订`  `week1-多项式回归` 修订次数说明错误。
 
 ### 2018.09.07
 
-1. `修复`  `week6-卷积神经网络` 改正卷积核大小。
-2. `修复`  `week3-谱聚类` 改正切图公式定义。
+1. `修订`  `week6-卷积神经网络` 改正卷积核大小。
+2. `修订`  `week3-谱聚类` 改正切图公式定义。
 
 ### 2018.09.03
 
-* `修复` `week2-决策树` 分类点错误，并替换配图。
-* `修复` `week6-RNN 循环神经网络` LSTM 公式错误。
-* `修复` `week6-使用 GAN 生成动漫人物头像` 修复 GAN 判别器模型配图错误。
+* `修订` `week2-决策树` 分类点错误，并替换配图。
+* `修订` `week6-RNN 循环神经网络` LSTM 公式错误。
+* `修订` `week6-使用 GAN 生成动漫人物头像` 修订 GAN 判别器模型配图错误。
 
 ### 2018.08.29
 
@@ -108,4 +111,4 @@
 
 ### 2018.08.28
 
-* `修复` `week2-决策树` 实验 1 处内容错误。
+* `修订` `week2-决策树` 实验 1 处内容错误。
